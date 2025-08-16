@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-dark: #0B1220;
+  --bg-light: #F8FAFC;
+}
+
+html { color-scheme: dark; }
+body { background: var(--bg-dark); color: white; }
+
+/* shadcn-like primitives */
+.btn { @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-medium bg-brand-indigo text-white hover:opacity-90; }
+.input { @apply w-full rounded-md border border-slate-700 bg-transparent px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-indigo; }
+.card { @apply rounded-lg border border-slate-800 bg-slate-900/40 p-4; }
+.navbar { @apply fixed bottom-0 left-0 right-0 bg-slate-900/80 backdrop-blur border-t border-slate-800 flex justify-around py-2; }
+.link { @apply text-brand-emerald hover:underline; }
